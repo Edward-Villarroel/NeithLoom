@@ -51,11 +51,7 @@ El flujo completo son 4 pasos, uno por pantalla:
 
 1. **Elegir imagen**: selecciona una imagen JPG o PNG desde tu equipo o desde la galería integrada.
 
-   `[screenshot: paso 1 "Elegir imagen" aquí]`
-
 2. **Ajustar**: elige el máximo de colores de hilo, el color de fondo, elimina zonas o recolorea con el cuentagotas. Comprueba la vista previa de los colores de hilo elegidos.
-
-   `[screenshot: paso 2 "Ajustar" aquí]`
 
 3. **Generar bordado**: elige la densidad (Baja / Media / Alta) y el tamaño de tu bastidor (predefinido o personalizado), y pulsa "Generar bordado". Verás una simulación del bordado dentro del bastidor elegido.
 
